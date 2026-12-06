@@ -1,3 +1,5 @@
+# **THE SILVAN SONS**
+
 **Chapter Name:** Silvan Sons
 
 **Allegiance:** [The Imperium of Man](https://wh40k.lexicanum.com/wiki/Imperium_of_Man)
@@ -21,17 +23,19 @@ The Silvan Sons is a loyalist Space Marines chapter founded in the [38th Millenn
 The Silvan Sons belong to a rich cultural heritage, centered around their reverence of unsullied nature and wilderness, deep respect for the dualistic properties of fire, veneration of their ancient druidic ancestors and of their bards' heroic tales told of their forebears; mixed with the legacy and philosophies that their forefathers took from their experiences with a[ Shattered Legions](https://wh40k.lexicanum.com/wiki/The_Shattered_Legions) encounter during the[ Horus Heresy](https://wh40k.lexicanum.com/wiki/Horus_Heresy). These ancient Virentians took up arms alongside these beleaguered legionaries in a short but brutal war against the planet's warp-twisted[ xenos](https://wh40k.lexicanum.com/wiki/Xenos) invaders, the Fomorians; leaving their culture infused with core philosophical tenets from members of the[ White Scars](https://wh40k.lexicanum.com/wiki/White_Scars),[ Salamanders](https://wh40k.lexicanum.com/wiki/Salamanders), and[ Raven Guard](https://wh40k.lexicanum.com/wiki/Raven_Guard) legions who were present. Today, the Silvan Sons know not which of the three legions their[ gene-seed](https://wh40k.lexicanum.com/wiki/Gene-Seed) originated from, but with celebration of diversity being at the heart of their belief system, it's rare for even the most inquisitive of Silvan Sons to dedicate much concern or focus to unraveling this mystery. Most instead see themselves as a product of all three, at least in spirit; but the Triarchy at the head of the chapter's command structure has one Triarch representing each of the three aforementioned legions' legacy and heritage.
 
 On the battlefield, having had a hard-won history of fighting back the seemingly never-ending hordes of Virentian's invaders - both xenos in origin and aligned with the[ Ruinous Powers](https://wh40k.lexicanum.com/wiki/Gods_of_Chaos) - the Silvan Sons have developed a keen sense of what it takes to purge both types of foe. Their specialism lies in the use of "hammer and anvil" tactics: Heavily-armoured infantry kill-teams (anvils) are deployed to key strategic positions intended to serve as both bulwarks for vulnerable allies and inviting shield walls against which massed abominations will throw themselves; meanwhile rapid attack elements strike the hammer-blow, unseen and unexpected.
-Homeworld
+
+# **HOMEWORLD**
 
 Virentis - colloquially called "Wildwood" by its inhabitants - is a single-planet system with a single moon (wherein both the planet and its sun are commonly referred to with the same name, interchangeably), relatively close to[ Raisa](https://wh40k.lexicanum.com/wiki/Raisa), in the Segmentum Tempestus. It’s largely forested (but still with mountain ranges, wide freshwater lakes, and few but notable icier and drier regions. Most of the prominent tree and plant species were brought from[ Terra](https://wh40k.lexicanum.com/wiki/Terra) when it was colonised, during the earlier part of the[ Dark Age of Technology](https://wh40k.lexicanum.com/wiki/Dark_Age_of_Technology).
-Populace
+
+# **POPULACE**
 
 Virentians very rarely do (or even can) venture particularly far away from some amount of woodland; it’s rare to see it as distant as the horizon, because of how wooded the planet is - the only exception to this being various mountain ranges that would obstruct sight of more woodlands. They treat the forests with the respect that they would offer sentient beings, feeling a two-way protective relationship and symbiosis. They believe it unwise and unlucky to go where trees cannot be seen - which is barely possible on a clear day; allowing for wide travel and a long-held tradition of exploration, particularly for reflective and meditative purposes. Most of the prominent tree species were brought from Terra when it was colonised, in the Dark Age of Technology. The people of Virentis would be said to inhabit what the Imperium classes as a “[Garden World](https://wh40k.lexicanum.com/wiki/Paradise_World)”, with the relatively peaceful and comparatively worry-free lifestyle that this would offer; but for millennia now, since the appearance of the Fomorians, the Virentians live in a state of constant vigilance against these murderous abominations.
 
 
-**HISTORY**
+# **HISTORY**
 
-**The Dark Age of Technology - Earlier Millennia**
+## **The Dark Age of Technology - Earlier Millennia**
 
 Early in this age, Virentis was discovered by a human exploration and settlement force whose mission had been to colonise a world that matched Terra’s ancient ecosystems as closely as possible, and transplant an abundance of preserved tree and plant species from Terra’s past. While largely reminiscent of pre-industrialised earth, it wasn’t able to be made into an exact replica. The different soil chemistry changed the characteristics of the plants a little; distorting colouration, longevity, palatability, durability, etc. and the majority of those that succeeded transplantation were those matching the colonists' records pertaining to the ecosystem of ancient northern Europe. Throughout the following millennia the planet suffered total abandonment and isolation from the rest of the galaxy; and without an influx of external influence and re-supply, the inhabitants gradually descended into a more primitive society, with a technological level typical of a Feudal World.
 
@@ -39,11 +43,11 @@ During this more primitive period, arising from an unknown source, a prophecy of
 
 Various schools of prophecy and spirituality came and went throughout the centuries and millennia. Some common themes persisted throughout, promoting the importance of developing the fortitude to withstand the struggles to come, rather than giving in to the aggression that would birth said violence. The now-ancient trees of the great forests came to be seen as the ultimate symbols of this enduring fortitude and stoicism.
 
-**The Dark Age of Technology - Later Millennia**
+## **The Dark Age of Technology - Later Millennia**
 
 Towards the end of the Dark Age of Technology, debris from a[ space hulk](https://wh40k.lexicanum.com/wiki/Space_Hulk) crashed into the largest mountain range on the planet, causing enough destruction to transform it into a single, gargantuan crater ringed by a jagged crown of harsh mountain peaks, warped by the impact. Now named Fomoria, this mountain range and its vile taint twisted the surrounding, great forest into a dark nest of horror. What spilled out of the space hulk was (and what now inhabits and spews forth from this crater is) a[ Chaos](https://wh40k.lexicanum.com/wiki/Chaos)-warped[ beastman](https://wh40k.lexicanum.com/wiki/Beastman)-like race that captures humans and animals, both for food and for reproduction; forever adding to and twisting their bestial, ever-changing humanoid-beast hybrid race. The people of this woodland world put aside the vast majority of their prior factional conflicts and united to begin what would become an as-yet unending campaign to fight back these hordes - hunting individual beasts roaming wildly and singularly through the darkened realm in some instances, and fighting back whole warbands in open battle in others.
 
-**The Age of Strife**
+## **The Age of Strife**
 
 Centuries later, an exploratory crusade from an off-shoot of Knight[ House Cadmus](https://wh40k.lexicanum.com/wiki/House_Cadmus) - named House Cilix - discovered the planet, and found themselves both in a potential new home similar to their original one (the mostly-forested Raisa), and presented with a calling similar to that of their ancestors back on the homeworld (the call-to-arms against rampaging, vicious mutant beasts). House Cilix took up the[ (chain)sword](https://wh40k.lexicanum.com/wiki/Chainsword) against the Formorian beasts, in defence of the Virentians and their sacred forests for a full year. The knightly house was honoured by the Virentians for their assistance in turning back what had become an insurmountable horde and for their allegiance in what was interpreted and declared to have been first of the three prophesied great wars.
 
@@ -52,7 +56,7 @@ The Virentians invited House Cilix to settle on their homeworld, in honour of th
 Throughout the years, while similarly descending into a medieval-esque technological lifestyle like that of the planet’s original inhabitants, the membership of the knightly house transformed from a matter of inherited privilege to an honour that was awarded only to those deemed most worthy, regardless of their ancestry. The original members of the knightly house were few, so they had to integrate with the Virentians, and adopt their customs - the Virentian people were too pragmatic for nepotism and inherited power. It’s unknown exactly how voluntary this transition initially was, as stories tell of knight and armiger[ Machine Spirits](https://wh40k.lexicanum.com/wiki/Machine_spirit) rejecting house Cilix nobles in favour of Virentian champions; this likely being a catalysing factor that forced House Cadmus’ hand when it came to integration and inter-breeding, to say the least.
 Over time, with the galaxy at large having gotten ever darker and more twisted by the Ruinous Powers, the violent nature of the Fomorians fermented more and more. Their acts of barbarism began creating a vergence of Chaos energy localised within their own darkened realm, waxing and waning in tandem with the Formorian population; ever increasingly difficult for the Virentians and House Cilix to hold in check.
 
-**The Horus Heresy**
+## **The Horus Heresy**
 
 During the Horus Heresy, an Adeptus Astartes ship limped to the Virentis system in dire need of repairs, not knowing that they’d be about to meet human inhabitants. The vessel was a small White Scars[ frigate](https://wh40k.lexicanum.com/wiki/Escort) that had taken on shattered legion elements of Salamander and Raven Guard forces, and had by this point suffered heavy losses from prolonged campaigns, single-handedly harrying[ traitor legion](https://wh40k.lexicanum.com/wiki/Chaos_Space_Marine) forces whenever and however they could.
 
@@ -63,17 +67,17 @@ The Astartes detachment was able to complete their repairs and left Virentis to 
 
 After leaving, one of the most senior legionaries that had fought alongside the Virentians - a Terran-born Salamander[ Librarian](https://wh40k.lexicanum.com/wiki/Librarian) (who’d loyally set aside his psychic practices after the judgement of the[ Council of Nikaea](https://wh40k.lexicanum.com/wiki/Council_of_Nikaea) and devoted that energy instead to study of ancient lore) wrote a log about the event. He recorded notes on the planet, the human population he’d been impressed by, their philosophies, as well as by the planet’s wilderness itself. He’d recognised a worthy culture of honour-driven, life-valuing, and tenacious humans that - surrounded by nature from ancient Terra - also knew the value of preserving that wilderness and its collective balance for mutual benefit. He noted that the Virentians were among some of the most “human” peoples that he'd come across in all the years of his long service.
 
-**The Age of the Imperium - Earlier Millennia**
+## **The Age of the Imperium - Earlier Millennia**
 
 In the years that followed, the people of Virentis integrated all that they’d learned from the Salamanders, the Raven Guard, and White Scars into their cultures; particularly the ways in which they waged war against the Fomorians. Heroic stories and songs of legendary champions, guardians, and sages - tales of the ancient Astartes that by this point epitomised their warrior culture - became a part of the Virentians’ bardic tradition, inspiring one another to match feats of courage, honour, and heroism.
 
 The people of Virentis were called upon to put this new wisdom and inspiration to the test countless times throughout the following millennia, as the beastman horde returned, twisted into yet more grotesque and terrifying shapes of murder incarnate; having been strengthened due to their lineage of descent from the few beasts that were strong enough to survive even an Astartes-led crusade.
 
-**The Age of the Imperium - The Age of Redemption**
+## **The Age of the Imperium - The Age of Redemption**
 
 Some time in the late 37th millennium, an Imperial exploratory fleet approached Virentis for the first time in millennia -  if only because of the miraculously still-functioning and sorely-needed Knights present. Surprisingly, the senior officials present (and subsequently their superiors on Terra) took a comparatively cooperative approach when integrating Virentis into the wider human community; offering the knights the status of allies rather than conscripted serfs, as had become increasingly common when knight worlds were re-discovered. House Cilix, after receiving necessary re-fits to their walking weapons of war, began lending their aid in battle against any and all enemies of man that they could find; leaving a token force to garrison the Virentis system at all times. It's assumed that part of the reason for not drawing Terra's ire for this independence was the relatively small size of the knightly house's full armament by this time, and their immediate zeal in pursuit of the enemy.
 
-**The Age of the Imperium - The Waning**
+## **The Age of the Imperium - The Waning**
 
 In M38, members of the[ Administratum](https://wh40k.lexicanum.com/wiki/Adeptus_Administratum) who had been working to re-build the Imperium's defences by creating new Space Marine chapters - as part of what had become known as the 23rd "Sentinel" Founding - had finally come into possession of the ancient log that recorded Virentis and its worthy inhabitants. Members of knight house Cilix were approached to act as the liaison for warrior kings and tribal leaders of the Virentians - who had until now been ignored in favour of the more obviously-valuable knight house - and soon preparations were put under way to begin the founding of a new space marine chapter.
 
@@ -83,7 +87,7 @@ In exchange for sacrificing the independence of the knightly house, and integrat
 
 The Silvan Sons swore oaths of allegiance with House Cilix, entering battle side-by-side whenever their objectives and oaths align. Into the present, one such oath remains whereby either a full company of space marines or a knightly detachment garrisons the planet’s system at all times, guarding against external threats. Both parties hold to an agreement to leave all but the most over-sized hordes of beastmen to the populace to fight off for themselves, to test themselves, and so that those most worthy of joining either the knightly order or the Astartes can be found.
 
-**The Age of the Imperium - The Era Indomitus**
+## **The Age of the Imperium - The Era Indomitus**
 
 After [Roboute Guilliman](https://wh40k.lexicanum.com/wiki/Roboute_Guilliman) returned to the galaxy at the head of the [Indomitus Crusade](https://wh40k.lexicanum.com/wiki/Indomitus_Crusade), bringing with him the gift of [Primaris](https://wh40k.lexicanum.com/wiki/Primaris_Space_Marines) space marine technology and bioengineering, the Silvan Sons not only gladly accepted this lifeline, but even made a full commitment to re-make the entire chapter anew in this new form. With Chapter Master Talorgan leading the way, every battle brother of the Silvan Sons committed to crossing the[ Rubicon Primaris](https://wh40k.lexicanum.com/wiki/Rubicon_Primaris), as a personal test and trial, as well as the best way to ensure that they remained at the cutting edge of combat efficiency.
 
