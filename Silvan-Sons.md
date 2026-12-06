@@ -1,10 +1,15 @@
-Chapter Name: Silvan Sons
+**Chapter Name:** Silvan Sons
 
-Allegiance:[ The Imperium of Man](https://wh40k.lexicanum.com/wiki/Imperium_of_Man)
-Founding:[ 23rd "Sentinel" Founding](https://wh40k.lexicanum.com/wiki/Founding#Twenty-Third_Founding)
-Primarch: Unknown. Considered most likely to be either[ Vulkan](https://wh40k.lexicanum.com/wiki/Vulkan),[ Corvus Corax](https://wh40k.lexicanum.com/wiki/Corvus_Corax), or[ Jaghatai Khan](https://wh40k.lexicanum.com/wiki/Jaghatai_Khan)
+**Allegiance:** [The Imperium of Man](https://wh40k.lexicanum.com/wiki/Imperium_of_Man)
+
+**Founding:** [23rd "Sentinel" Founding](https://wh40k.lexicanum.com/wiki/Founding#Twenty-Third_Founding)
+
+**Primarch:** Unknown. Considered most likely to be either [Vulkan](https://wh40k.lexicanum.com/wiki/Vulkan), [Corvus Corax](https://wh40k.lexicanum.com/wiki/Corvus_Corax), or [Jaghatai Khan](https://wh40k.lexicanum.com/wiki/Jaghatai_Khan)
+
 Chapter Master: Talorgan
+
 Homeworld: Virentis
+
 Speciality: Heavily-armoured, overt and storm-breaking "anvil" infantry, supported by rapid, unseen "hammer" assets.
 Colours: Pine green, firery orange, and black
 Overview
