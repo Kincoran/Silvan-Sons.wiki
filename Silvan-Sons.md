@@ -196,7 +196,7 @@ Psycho-indoctrination processes also pose a comparatively greater challenge when
 
 ### **Chapter Appearance**
 
-<img width="529" height="725" alt="Untitledx" src="https://github.com/user-attachments/assets/183b9a41-28e3-43ff-ac0f-baa8c30d7293" />
+<img width="264.5" height="362.5" alt="Untitledx" src="https://github.com/user-attachments/assets/183b9a41-28e3-43ff-ac0f-baa8c30d7293" />
 
 The main body of Astartes armour is pine green, with orange shoulder plates and helmets, and black Imperialis and trim. These were also the colours of the Knights of House Cilix before the founding of the Silvan Sons; similar to but distinct from that of the ruling house of their homeworld, House Cadmus (predominantly green, with some yellow, too).
 
