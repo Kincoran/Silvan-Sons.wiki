@@ -164,7 +164,7 @@ Psycho-indoctrination processes also pose a comparatively greater challenge when
 
 ### **Chapter Appearance**
 
-<img width="194" height="182" alt="UpdatedPinemarinesRoster" src="https://github.com/user-attachments/assets/15a38223-8d64-4663-b156-ce62c328e354" />
+<img width="388" height="364" alt="UpdatedPinemarinesRoster" src="https://github.com/user-attachments/assets/15a38223-8d64-4663-b156-ce62c328e354" />
 
 The main body of Astartes armour is pine green, with orange shoulder plates and helmets, and black Imperialis and trim. These were also the colours of the Knights of House Cilix before the founding of the Silvan Sons; similar to but distinct from that of the ruling house of their homeworld, House Cadmus (predominantly green, with some yellow, too).
 
@@ -180,7 +180,7 @@ Astartes in specialist roles have armour that is mostly in line with the Codex A
 
 ### **Chapter Symbol**
 
-<img width="179" height="3154" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
+<img width="179" height="154" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
 
 The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's ancient civilisations attribute to a group known as the Insular Celts.  Its interlocked, bound nature is a symbol of strength through cooperation and inclusion, and the 3 elements of the symbol have numerous triple-meanings for the Virentians:
 
