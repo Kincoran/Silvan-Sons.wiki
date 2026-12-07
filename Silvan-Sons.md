@@ -266,13 +266,13 @@ Command of the Silvan Sons' flag ship is always entrusted to The Chapter Master,
 
 Each of the other Clan-companies' Captains command one of the Silvan Sons' seven Astartes [Strike Cruisers](https://wh40k.lexicanum.com/wiki/Strike_Cruiser); as well as a number of associated [support vessels (escorts, landers, and the like)](https://wh40k.lexicanum.com/wiki/Space_Marine_Fleet#Escorts). Each is assigned a name relating to the Clan-comany to which it's assigned. I.e. During the current era, in which Chapter Master Talorgan of Clan-company Derwen, and Captains Taran (Clan-company Bedwen) and Loarn (Ywen) command Battle Barges Shield of Virentis, Wildwood's Wrath, and Shadow Purge (respectively), the other vessels are named:
 
-- Strike Cruiser Bedwen
-- Strike Cruiser Onnen
-- Strike Cruiser Aethnen
-- Strike Cruiser Collen
-- Strike Cruiser Merywen
-- Strike Cruiser Gwernen
-- Strike Cruiser Celynnen
+- **Strike Cruiser Bedwen**
+- **Strike Cruiser Onnen**
+- **Strike Cruiser Aethnen**
+- **Strike Cruiser Collen**
+- **Strike Cruiser Merywen**
+- **Strike Cruiser Gwernen**
+- **Strike Cruiser Celynnen**
 
 Whenever the Chapter's command structure alters, and a new Chapter Master or Triarch is chosen, vessel names change accordindly. Because the oath sworn with Knight House Cilix - whereby at least one company of the Silvan Sons or one deployment of Knights will be remain in-system to defend Virentis - it's common to see at least one of the aforementioned Strike Cruisers in orbit, protecting the homeworld.
 
@@ -338,7 +338,7 @@ The Silvan Sons have a relationship with the [Inquisition](https://wh40k.lexican
 
 <br>
 
-## REAL-WORLD, MYTHOLOGICAL, AND FICTION-BASED CULTURAL INFLUENCES**
+## **REAL-WORLD, MYTHOLOGICAL, AND FICTION-BASED CULTURAL INFLUENCES**
 
 This chapter was inspired by the real-world [Insular Celts](https://en.wikipedia.org/wiki/Insular_Celts) and the [peoples that preceded them](https://en.wikipedia.org/wiki/Neolithic_British_Isles); with elements of [bardic](https://en.wikipedia.org/wiki/Bard) representation in their chaplains, [ovate](https://en.wikipedia.org/wiki/Vates)-like influences filled with [animistic](https://en.wikipedia.org/wiki/Animism), ecologically-minded philosophies and bio-chemical know-how empowering the apothecaries, and a combination of [divination](https://en.wikipedia.org/wiki/Divination) abilities and the pre-iron age peoples' reverence of fire-ritual and [sun-veneration](https://en.wikipedia.org/wiki/Solar_deity#Celtic_mythology) wielded by the librarians similar to ancient [druids](https://en.wikipedia.org/wiki/Druid) - heroic stories to empower them, reminders of their verdant home to revitalise them, and the indomitable power of fire to forge their defences as well as to annihilate their enemies.
 
