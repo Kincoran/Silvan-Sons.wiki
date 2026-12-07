@@ -180,7 +180,7 @@ Astartes in specialist roles have armour that is mostly in line with the Codex A
 
 ### **Chapter Symbol**
 
-<img width="714" height="616" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
+<img width="357" height="308" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
 
 The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's ancient civilisations attribute to a group known as the Insular Celts.  Its interlocked, bound nature is a symbol of strength through cooperation and inclusion, and the 3 elements of the symbol have numerous triple-meanings for the Virentians:
 
