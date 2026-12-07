@@ -161,7 +161,7 @@ Psycho-indoctrination processes also pose a comparatively greater challenge when
 
 ## **HERALDRY**
 
-### **CHAPTER APPEARANCE**
+### **Chapter Appearance**
 
 The main body of Astartes armour is pine green, with orange shoulder plates and helmets, and black Imperialis and trim. These were also the colours of the Knights of House Cilix before the founding of the Silvan Sons; similar to but distinct from that of the ruling house of their homeworld, House Cadmus (predominantly green, with some yellow, too).
 
@@ -175,7 +175,7 @@ Silvan Sons each wear their chapter symbol on their left [pauldron](https://wh40
 
 Astartes in specialist roles have armour that is mostly in line with the Codex Astartes guidelines, with slight tonal changes made to match elements of the colour scheme of the base marine armour. E.g. While their Chaplains wear the tyical all-black armour, their Techmarine's armour is predominantly orange, their Chaplains choose their brothers' use of silver as their main colour, and their Librarians use a shade of Blue that has noticeable amounts of the rest of the chapter's green tone mixed into it.
 
-### **CHAPTER SYMBOL**
+### **Chapter Symbol**
 
 The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's ancient civilisations attribute to a group known as the Insular Celts.  Its interlocked, bound nature is a symbol of strength through cooperation and inclusion, and the 3 elements of the symbol have numerous triple-meanings for the Virentians:
 
@@ -189,7 +189,7 @@ The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's a
 
 ## **NOTED ELEMENTS OF THE SILVAN SONS**
 
-### **WARGEAR**
+### **Wargear**
 
 Having made the full, company-wide transition to Primaris marines, Silvan Sons infantry wear not only armour marks in accordance with this, but specifically favour Gravis armour in almost all situations. This is due to its maximised ability to preserve users’ life in even the most dire of circumstances and act as a shield wall of sorts, with which to protect those in need; in keeping with their culture. Only marines that operate vehicles use lighter armour.
 
@@ -199,7 +199,7 @@ While the Silvan Sons field [Aggressors](https://wh40k.lexicanum.com/wiki/Aggres
 
 Larger vehicles are less common than in most chapters, possibly owing to their habits of woodland navigation and mountaineering (nothing much bigger than a man would easily navigate through a forest, nor climb over rocky terrain). For this reason, Silvan Sons prefer airborne transports to the likes of [Land Raiders](https://wh40k.lexicanum.com/wiki/Land_Raider) - [Stormraven Gunships](https://wh40k.lexicanum.com/wiki/Stormraven_Gunship) are particularly favoured, for their ability to carry Dreadnoughts alongside full squads of infantry - and lighter, faster attack vehicles; likely owing largely in part to the influence of the White Scars.
 
-### **RELICS**
+### **Relics**
 
 - **Areadbhar:** A relic [Power Spear](https://wh40k.lexicanum.com/wiki/Power_Lance) of renowned striking precision, with a fiery aura, and an as yet unexplained tendency to return to its wielder whenever thrown.
 - **Caladbolg:** A relic [Omnissian Power Axe](https://wh40k.lexicanum.com/wiki/Omnissian_Axe), currently wielded by the senior Techmarine Rúadán. This mighty, two-handed weapon is renowned for its storied history in battle against giant, mechanical contraptions (particularly [Daemon Engines](https://wh40k.lexicanum.com/wiki/Daemon_Engine)); hewing and felling foes many times larger than its bearer; with an ominous crackle of lightning-like energy erupting on contact with the enemy.
@@ -209,7 +209,7 @@ Larger vehicles are less common than in most chapters, possibly owing to their h
 - **Lorg Mór:** A relic [Crozius Arcanum](https://wh40k.lexicanum.com/wiki/Crozius_Arcanum), currently wielded by Bard-Chaplain Torna. It’s currently unknown whether this weapon has truly been literally infused with the character that is attributed to it, or whether it owes its reputation to the current wielder. As well as its legendary record of smiting foul creatures unnumbered, stories are also told of its ability - when seen by those who have fallen in battle and are holding onto their last breaths - to raise them from the clutches of death, and bring the injured back into the fight in full force.
 - **Orna:** Relic power sword, currently wielded by Chapter Master Talorgan, of clan Ywen. This blade was taken from a Fomorian warlord, and re-forged. When first found, due to its design and form, it was thought to have originally been an ancient Virentian blade, from the Dark Age of Technology. Now, it retains some amount of chaotic taint from its time in the hands of the Fomorians, whereby it grants visions of the sword’s past deeds, offering its wilder a small amount of insight and knowledge of those twisted by the warp; both on Virentis and off-world. It takes a truly indomitable will to wield this weapon, successfully using the tactical and strategic advantage it bestows, while steeling oneself against the horrific nightmares and vile temptations that these visions impart.
 
-### **CHAPTER FLEET**
+### **Chapter Fleet**
 
 The Silvan Sons possess three ancient [Battle Barges](https://wh40k.lexicanum.com/wiki/Battle_Barge) that they've utilised without loss since the founding of their chapter. Each Battle Barge is entrusted to each member of the Triarchy, to lead their campaigns with the full might of potentially transporting a warband the size of three Clan-companies. They're each named:
 Shield of Virentis: The Silvan Sons' current flagship, commanded by Chapter Master Talorgan, and utilised primarily by Clan-company Derwen.
