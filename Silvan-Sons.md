@@ -33,7 +33,6 @@ Virentis - colloquially called "Wildwood" by its inhabitants - is a single-plane
 
 Virentians very rarely do (or even can) venture particularly far away from some amount of woodland; it’s rare to see it as distant as the horizon, because of how wooded the planet is - the only exception to this being various mountain ranges that would obstruct sight of more woodlands. They treat the forests with the respect that they would offer sentient beings, feeling a two-way protective relationship and symbiosis. They believe it unwise and unlucky to go where trees cannot be seen - which is barely possible on a clear day; allowing for wide travel and a long-held tradition of exploration, particularly for reflective and meditative purposes. Most of the prominent tree species were brought from Terra when it was colonised, in the Dark Age of Technology. The people of Virentis would be said to inhabit what the Imperium classes as a “[Garden World](https://wh40k.lexicanum.com/wiki/Paradise_World)”, with the relatively peaceful and comparatively worry-free lifestyle that this would offer; but for millennia now, since the appearance of the Fomorians, the Virentians live in a state of constant vigilance against these murderous abominations.
 
-
 ## **HISTORY**
 
 ### **The Dark Age of Technology - Earlier Millennia**
@@ -165,6 +164,8 @@ Psycho-indoctrination processes also pose a comparatively greater challenge when
 
 ### **Chapter Appearance**
 
+<img width="773" height="728" alt="UpdatedPinemarinesRoster" src="https://github.com/user-attachments/assets/15a38223-8d64-4663-b156-ce62c328e354" />
+
 The main body of Astartes armour is pine green, with orange shoulder plates and helmets, and black Imperialis and trim. These were also the colours of the Knights of House Cilix before the founding of the Silvan Sons; similar to but distinct from that of the ruling house of their homeworld, House Cadmus (predominantly green, with some yellow, too).
 
 Whether or not by coincidence, as well as matching the heraldic colours of House Cilix, the choice of green for the Silvan Son’s armour is also thought to have been inspired by the great forests of Virentis; it being the most abundant colour found on the planet and a symbol of the life that thrives there. The black elements are in some cases (to differing degrees for different marines) the ritually-treated, blackened wood from their homeworld, known for its increasingly durable nature as it ages. In addition to this, Silvan Sons purposefully mix in some of the various orange fruits' juices and oils into the orange elements of their armour. This way - between these fruit secretions and the wooden armour elements - Silvan Sons have a treasured, sacred piece of their homeworld with them wherever else they find themselves in the galaxy; reminding them at all times of what they're fighting for. Orange was chosen, during the founding of the chapter, for its threefold symbolism (like much of the rest of the Silvan Sons' iconography), representing:
@@ -178,6 +179,8 @@ Silvan Sons each wear their chapter symbol on their left [pauldron](https://wh40
 Astartes in specialist roles have armour that is mostly in line with the Codex Astartes guidelines, with slight tonal changes made to match elements of the colour scheme of the base marine armour. E.g. While their Chaplains wear the tyical all-black armour, their Techmarine's armour is predominantly orange, their Chaplains choose their brothers' use of silver as their main colour, and their Librarians use a shade of Blue that has noticeable amounts of the rest of the chapter's green tone mixed into it.
 
 ### **Chapter Symbol**
+
+<img width="714" height="616" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
 
 The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's ancient civilisations attribute to a group known as the Insular Celts.  Its interlocked, bound nature is a symbol of strength through cooperation and inclusion, and the 3 elements of the symbol have numerous triple-meanings for the Virentians:
 
