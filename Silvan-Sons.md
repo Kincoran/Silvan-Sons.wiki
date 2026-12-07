@@ -1,5 +1,7 @@
 # **THE SILVAN SONS**
 
+<img width="180" height="243" alt="SilvanSonsMarineBordered" src="https://github.com/user-attachments/assets/75736ea6-b742-42c8-af94-82bbb3ecb003" />
+
 **Allegiance:** [The Imperium of Man](https://wh40k.lexicanum.com/wiki/Imperium_of_Man)
 
 **Founding:** [23rd "Sentinel" Founding](https://wh40k.lexicanum.com/wiki/Founding#Twenty-Third_Founding)
