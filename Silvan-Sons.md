@@ -17,6 +17,7 @@
 **Colours:** Pine green, firery orange, and black
 
 <br>
+
 ## **OVERVIEW**
 
 The Silvan Sons is a loyalist Space Marines chapter founded in the [38th Millennium](https://wh40k.lexicanum.com/wiki/M38), as part of the the 23rd "Sentinel" founding, with an uncertain Primarch and gene seed heritage. The chapter's homeworld is the heavily-forested and mountainous [Feudal World](https://wh40k.lexicanum.com/wiki/Feudal_World) of Virentis, in the [Segmentum Tempestus](https://wh40k.lexicanum.com/wiki/Segmentum_Tempestus).
@@ -26,16 +27,19 @@ The Silvan Sons belong to a rich cultural heritage, centered around their revere
 On the battlefield, having had a hard-won history of fighting back the seemingly never-ending hordes of Virentian's invaders - both xenos in origin and aligned with the [Ruinous Powers](https://wh40k.lexicanum.com/wiki/Gods_of_Chaos) - the Silvan Sons have developed a keen sense of what it takes to purge both types of foe. Their specialism lies in the use of "hammer and anvil" tactics: Heavily-armoured infantry kill-teams (anvils) are deployed to key strategic positions intended to serve as both bulwarks for vulnerable allies and inviting shield walls against which massed abominations will throw themselves; meanwhile rapid attack elements strike the hammer-blow, unseen and unexpected.
 
 <br>
+
 ## **HOMEWORLD**
 
 Virentis - colloquially called "Wildwood" by its inhabitants - is a single-planet system with a single moon (wherein both the planet and its sun are commonly referred to with the same name, interchangeably), relatively close to [Raisa](https://wh40k.lexicanum.com/wiki/Raisa), in the Segmentum Tempestus. It’s largely forested (but still with mountain ranges, wide freshwater lakes, and few but notable icier and drier regions. Most of the prominent tree and plant species were brought from [Terra](https://wh40k.lexicanum.com/wiki/Terra) when it was colonised, during the earlier part of the [Dark Age of Technology](https://wh40k.lexicanum.com/wiki/Dark_Age_of_Technology).
 
 <br>
+
 ## **POPULACE**
 
 Virentians very rarely do (or even can) venture particularly far away from some amount of woodland; it’s rare to see it as distant as the horizon, because of how wooded the planet is - the only exception to this being various mountain ranges that would obstruct sight of more woodlands. They treat the forests with the respect that they would offer sentient beings, feeling a two-way protective relationship and symbiosis. They believe it unwise and unlucky to go where trees cannot be seen - which is barely possible on a clear day; allowing for wide travel and a long-held tradition of exploration, particularly for reflective and meditative purposes. Most of the prominent tree species were brought from Terra when it was colonised, in the Dark Age of Technology. The people of Virentis would be said to inhabit what the Imperium classes as a “[Garden World](https://wh40k.lexicanum.com/wiki/Paradise_World)”, with the relatively peaceful and comparatively worry-free lifestyle that this would offer; but for millennia now, since the appearance of the Fomorians, the Virentians live in a state of constant vigilance against these murderous abominations.
 
 <br>
+
 ## **HISTORY**
 
 ### **The Dark Age of Technology - Earlier Millennia**
@@ -47,11 +51,13 @@ During this more primitive period, arising from an unknown source, a prophecy of
 Various schools of prophecy and spirituality came and went throughout the centuries and millennia. Some common themes persisted throughout, promoting the importance of developing the fortitude to withstand the struggles to come, rather than giving in to the aggression that would birth said violence. The now-ancient trees of the great forests came to be seen as the ultimate symbols of this enduring fortitude and stoicism.
 
 <br>
+
 ### **The Dark Age of Technology - Later Millennia**
 
 Towards the end of the Dark Age of Technology, debris from a [space hulk](https://wh40k.lexicanum.com/wiki/Space_Hulk) crashed into the largest mountain range on the planet, causing enough destruction to transform it into a single, gargantuan crater ringed by a jagged crown of harsh mountain peaks, warped by the impact. Now named Fomoria, this mountain range and its vile taint twisted the surrounding, great forest into a dark nest of horror. What spilled out of the space hulk was (and what now inhabits and spews forth from this crater is) a [Chaos](https://wh40k.lexicanum.com/wiki/Chaos)-warped [beastman](https://wh40k.lexicanum.com/wiki/Beastman)-like race that captures humans and animals, both for food and for reproduction; forever adding to and twisting their bestial, ever-changing humanoid-beast hybrid race. The people of this woodland world put aside the vast majority of their prior factional conflicts and united to begin what would become an as-yet unending campaign to fight back these hordes - hunting individual beasts roaming wildly and singularly through the darkened realm in some instances, and fighting back whole warbands in open battle in others.
 
 <br>
+
 ### **The Age of Strife**
 
 Centuries later, an exploratory crusade from an off-shoot of Knight [House Cadmus](https://wh40k.lexicanum.com/wiki/House_Cadmus) - named House Cilix - discovered the planet, and found themselves both in a potential new home similar to their original one (the mostly-forested Raisa), and presented with a calling similar to that of their ancestors back on the homeworld (the call-to-arms against rampaging, vicious mutant beasts). House Cilix took up the [(chain)sword](https://wh40k.lexicanum.com/wiki/Chainsword) against the Formorian beasts, in defence of the Virentians and their sacred forests for a full year. The knightly house was honoured by the Virentians for their assistance in turning back what had become an insurmountable horde and for their allegiance in what was interpreted and declared to have been first of the three prophesied great wars.
@@ -63,6 +69,7 @@ Throughout the years, while similarly descending into a medieval-esque technolog
 Over time, with the galaxy at large having gotten ever darker and more twisted by the Ruinous Powers, the violent nature of the Fomorians fermented more and more. Their acts of barbarism began creating a vergence of Chaos energy localised within their own darkened realm, waxing and waning in tandem with the Formorian population; ever increasingly difficult for the Virentians and House Cilix to hold in check.
 
 <br>
+
 ### **The Horus Heresy**
 
 During the Horus Heresy, an Adeptus Astartes ship limped to the Virentis system in dire need of repairs, not knowing that they’d be about to meet human inhabitants. The vessel was a small White Scars [frigate](https://wh40k.lexicanum.com/wiki/Escort) that had taken on shattered legion elements of Salamander and Raven Guard forces, and had by this point suffered heavy losses from prolonged campaigns, single-handedly harrying [traitor legion](https://wh40k.lexicanum.com/wiki/Chaos_Space_Marine) forces whenever and however they could.
@@ -76,6 +83,7 @@ The Astartes detachment was able to complete their repairs and left Virentis to 
 After leaving, one of the most senior legionaries that had fought alongside the Virentians - a Terran-born Salamander [Librarian](https://wh40k.lexicanum.com/wiki/Librarian) (who’d loyally set aside his psychic practices after the judgement of the [Council of Nikaea](https://wh40k.lexicanum.com/wiki/Council_of_Nikaea) and devoted that energy instead to study of ancient lore) wrote a log about the event. He recorded notes on the planet, the human population he’d been impressed by, their philosophies, as well as by the planet’s wilderness itself. He’d recognised a worthy culture of honour-driven, life-valuing, and tenacious humans that - surrounded by nature from ancient Terra - also knew the value of preserving that wilderness and its collective balance for mutual benefit. He noted that the Virentians were among some of the most “human” peoples that he'd come across in all the years of his long service.
 
 <br>
+
 ### **The Age of the Imperium - Earlier Millennia**
 
 In the years that followed, the people of Virentis integrated all that they’d learned from the Salamanders, the Raven Guard, and White Scars into their cultures; particularly the ways in which they waged war against the Fomorians. Heroic stories and songs of legendary champions, guardians, and sages - tales of the ancient Astartes that by this point epitomised their warrior culture - became a part of the Virentians’ bardic tradition, inspiring one another to match feats of courage, honour, and heroism.
@@ -83,11 +91,13 @@ In the years that followed, the people of Virentis integrated all that they’d 
 The people of Virentis were called upon to put this new wisdom and inspiration to the test countless times throughout the following millennia, as the beastman horde returned, twisted into yet more grotesque and terrifying shapes of murder incarnate; having been strengthened due to their lineage of descent from the few beasts that were strong enough to survive even an Astartes-led crusade.
 
 <br>
+
 ### **The Age of the Imperium - The Age of Redemption**
 
 Some time in the late 37th millennium, an Imperial exploratory fleet approached Virentis for the first time in millennia -  if only because of the miraculously still-functioning and sorely-needed Knights present. Surprisingly, the senior officials present (and subsequently their superiors on Terra) took a comparatively cooperative approach when integrating Virentis into the wider human community; offering the knights the status of allies rather than conscripted serfs, as had become increasingly common when knight worlds were re-discovered. House Cilix, after receiving necessary re-fits to their walking weapons of war, began lending their aid in battle against any and all enemies of man that they could find; leaving a token force to garrison the Virentis system at all times. It's assumed that part of the reason for not drawing Terra's ire for this independence was the relatively small size of the knightly house's full armament by this time, and their immediate zeal in pursuit of the enemy.
 
 <br>
+
 ### **The Age of the Imperium - The Waning**
 
 In M38, members of the [Administratum](https://wh40k.lexicanum.com/wiki/Adeptus_Administratum) who had been working to re-build the Imperium's defences by creating new Space Marine chapters - as part of what had become known as the 23rd "Sentinel" Founding - had finally come into possession of the ancient log that recorded Virentis and its worthy inhabitants. Members of knight house Cilix were approached to act as the liaison for warrior kings and tribal leaders of the Virentians - who had until now been ignored in favour of the more obviously-valuable knight house - and soon preparations were put under way to begin the founding of a new space marine chapter.
@@ -99,6 +109,7 @@ In exchange for sacrificing the independence of the knightly house, and integrat
 The Silvan Sons swore oaths of allegiance with House Cilix, entering battle side-by-side whenever their objectives and oaths align. Into the present, one such oath remains whereby either a full company of space marines or a knightly detachment garrisons the planet’s system at all times, guarding against external threats. Both parties hold to an agreement to leave all but the most over-sized hordes of beastmen to the populace to fight off for themselves, to test themselves, and so that those most worthy of joining either the knightly order or the Astartes can be found.
 
 <br>
+
 ### **The Age of the Imperium - The Era Indomitus**
 
 After [Roboute Guilliman](https://wh40k.lexicanum.com/wiki/Roboute_Guilliman) returned to the galaxy at the head of the [Indomitus Crusade](https://wh40k.lexicanum.com/wiki/Indomitus_Crusade), bringing with him the gift of [Primaris](https://wh40k.lexicanum.com/wiki/Primaris_Space_Marines) space marine technology and bioengineering, the Silvan Sons not only gladly accepted this lifeline, but even made a full commitment to re-make the entire chapter anew in this new form. With Chapter Master Talorgan leading the way, every battle brother of the Silvan Sons committed to crossing the [Rubicon Primaris](https://wh40k.lexicanum.com/wiki/Rubicon_Primaris), as a personal test and trial, as well as the best way to ensure that they remained at the cutting edge of combat efficiency.
@@ -112,6 +123,7 @@ Recently, the Silvan Sons have been most prominently observed in three main camp
 - The third campaign that Silvan Sons are most reknowned for is their answering Terra's call to crusade northwards in an attempt to stem the tide of chaotic abominations flowing out of the newly-emerged [Siren's Storm](https://wh40k.lexicanum.com/wiki/Siren%27s_Storm) warp rift.
 
 <br>
+
 ## **GENE-SEED**
 
 While the origins of the Silvan Sons’ gene-seed is unknown, the three legions who visited during the heresy are thought to be the most likely candidates from whom this chapter is descended. However, it has also been suggested by some that the [Dark Angels](https://wh40k.lexicanum.com/wiki/Dark_Angels) had taken an interest in forming this chapter - it’s thought that the sons of the [Lion](https://wh40k.lexicanum.com/wiki/Lion_El%27Jonson) likely sought to re-establish some of their heritage, fighting [beasts of an ancient and unknown power](https://wh40k.lexicanum.com/wiki/Great_Beasts_of_Caliban) in [vast forests](https://wh40k.lexicanum.com/wiki/Caliban), alongside an ancient, storied, and honourable [knightly order](https://wh40k.lexicanum.com/wiki/The_Order). Rumours abound of whisperings in the ears of [Unforgiven](https://wh40k.lexicanum.com/wiki/Unforgiven) chapter masters from the [Watchers in the Dark](https://wh40k.lexicanum.com/wiki/Watchers_in_the_Dark); informing [Inner Circle](https://wh40k.lexicanum.com/wiki/Inner_Circle) members - particularly those belonging to the [Guardians of the Covenant](https://wh40k.lexicanum.com/wiki/Guardians_of_the_Covenant) - about Virentis, its location, and its significance.
@@ -121,6 +133,7 @@ The physiology (just as much as the culture) of these Astartes is said to most-c
 The gene seed of the Silvan Sons seems to be entirely pure, with a range of their survival-assisting organs having been independently-observed serving them in the field with witnesses from across multiple branches of the Imperium; though it has neither been confirmed nor denied that the Silvan Sons are able to use their [Betcher’s Gland](https://wh40k.lexicanum.com/wiki/Creation_of_a_Space_Marine#Betcher.27s_Gland) to spit venom, or whether they have been able to make use of their [Omophagea](https://wh40k.lexicanum.com/wiki/Creation_of_a_Space_Marine#Omophagea). It’s noted in Imperial records, too, that with this chapter having now fully undergone either replacement by [Rubicon Primaris](https://wh40k.lexicanum.com/wiki/Rubicon_Primaris), the gene-seed would likely have been cleansed of any such deficiencies anyway; even if these are sons of a legion that was known to historically have had malfunctioning adaptations.
 
 <br>
+
 ## **CULTURE**
 
 Virentians - both human and transhuman alike - prize resilience and mental fortitude greatly, both being necessary in their culture to put oneself between an ally and whatever threatens them. They’re as respectful of independence and self-sufficiency (when it’s in accordance with their environment) as they are ready to join together for a noble cause (particularly in defence of one another).
@@ -136,6 +149,7 @@ This focus on natural balance has led to the displeasure of some forces and peop
 Even in the early days of their founding - and when stood in comparison with more ancient chapters - the Silvan Sons still haven't seen themselves as being new to the fight. They’ve been actively struggling, strategising, and sacrificing against vile creatures bent on their obliteration for millennia.
 
 <br>
+
 ## **COMBAT DOCTRINE**
 
 The Silvan Sons take a ‘Hammer and Anvil’ approach in most of their larger-scale combat engagements, wherein the bulk of their infantry - typically deployed in Mark X [Gravis armour](https://wh40k.lexicanum.com/mediawiki/index.php?title=Gravis_Armor&redirect=no) or [Terminator armour](https://wh40k.lexicanum.com/wiki/Terminator_Armour) - and fortifications serve as the anvil (a bulwark for the storm to break against), while a separate, much more mobile detachment of [Inceptors](https://wh40k.lexicanum.com/wiki/Inceptor_Squad), [Outriders](https://wh40k.lexicanum.com/wiki/Primaris_Outrider), and transported Close Support units engage rapidly, like the strike of a hammer; surprising and outflanking wherever possible. The chapter is roughly equally adept at fighting both xenos and Chaos foes with these tactics; coming from a people who’ve fought some mutated mix of the two for millennia. The beasts that stalk their forests are as alien as they are warp-tainted.
@@ -145,6 +159,7 @@ Silvan Sons are as mindful of the importance of strength as they are of resilien
 Virentians of all forms most commonly use the name of their homeworld as their battle cry, particularly if they’re fighting a defensive battle. Silvan Sons commonly, alternatively use the name of their leader in any particular engagement as their battle-cry. As a unifying mark of honour and respect for the champion that’s led them into combat - particularly when said leader is at the heart of battle, needs aid, or is leading the charge. This has served as a mechanism by which the reputations of particularly-storied Captains and Chapter Masters have entered into the folklore of some of their enemies - inspiring fear in some, and determination to meet this fabled champion in battle in others - and into the legends of the populaces that they save. Said leaders, rather than use their own name, use the name that they've given to their chosen weapon as their battle cry; creating a similar, parallel legacy.
 
 <br>
+
 ## **CHAPTER ORGANISATION**
 
 The Silvan Sons are organised into nine standard battle [companies](https://wh40k.lexicanum.com/wiki/Space_Marine_Company) (from the second company through to the tenth) operating somewhat-differently from the standard organisational structure outlined in the [Codex Astartes](https://wh40k.lexicanum.com/wiki/Codex_Astartes): Each company - a clan, in the nomenclature of the Silvan Sons themselves - is fully self-contained potentially independent deployment, containing everything from armoured assets and transport vehicles to full complements of infantry and [Scouts](https://wh40k.lexicanum.com/wiki/Space_Marine_Scout) (including the capacity to train their own, new [Aspirants](https://wh40k.lexicanum.com/wiki/Aspirant)). Each of those nine can and often does function as its own strike force, but it’s just as common for multiple detachments from several different clans to band together, depending on the requirements of the mission - and according to oaths shared between [Captains](https://wh40k.lexicanum.com/wiki/Space_Marine_Captain). Each clan is more a representation of a home from which the space marine originates - representing a place, a people, and a culture from which they originally lived before becoming an Astartes aspirant; and also the brotherhood in which the space marine was trained and gained his first battle honours. Silvan Son deployments resemble a collection of groups from various clans, bound together by an oath and an inspiring war-leader.
@@ -168,6 +183,7 @@ The clan-company names are as follows:
 Because each clan has its own complements of all standard battlefield unit types there is no set [scout company](https://wh40k.lexicanum.com/wiki/Codex_Astartes#Scout_Company), as each company inducts newly-joined marines into pre-existing units, akin to the practice of the [Black Templars](https://wh40k.lexicanum.com/wiki/Black_Templars) - sometimes a squad will be split up into even smaller, independent units known as a Spar, mid-mission; consisting of one experience Silvan Son and one or more of his scout brothren. Specialised Astartes (Apothecaries, Chaplains, etc.) typically begin their service in their Clan-company, are recruited into the Chapter's Apothecarium/Chaplaincy/etc. and then will return to their initial Clan-company whenever possible; though transfers occur when required.
 
 <br>
+
 ## **RECRUITMENT**
 
 Only fully-grown (though still relatively young) men are chosen to be Astartes aspirants, once their deeds in battle against the Fomorians are storied enough to be found immortalised in bardic verse by those that they defend. The process of undergoing the transformation into an Astartes is significantly more gruelling and risky than usual because of this adult status, which is why only literal hero figures are chosen as candidates, and why those that succeed are reportedly that much tougher than typical Astartes of other chapters (though not necessarily more capable in a fuller sense).
@@ -175,6 +191,7 @@ Only fully-grown (though still relatively young) men are chosen to be Astartes a
 Psycho-indoctrination processes also pose a comparatively greater challenge when candidates have already reached adulthood, meaning that only those with the most robust psyches can withstand it; and resulting in only partial indoctrination - fully versed in the importance of defending mankind and fighting its enemies, but also possessing push-back against expectations of total subordination to powers and policies outside of their own values and priorities. This incomplete indoctrination process means that those marines that are chosen to serve as specialists that require further tuition off-word - such as Techmarines, Chaplains, etc. - return home notably less-influenced by their [Martian](https://wh40k.lexicanum.com/wiki/Mars) and [Ecclesiastical](https://wh40k.lexicanum.com/wiki/Ecclesiarchy) experiences than those of other chapters’ specialists. Silvan Sons know the importance of keeping the extent of this as insular a matter as possible, and what little extent of this nature has made its way to Terra has caused concern; so far abated when counter-balanced against the chapter's service record to date.
 
 <br>
+
 ## **HERALDRY**
 
 ### **Chapter Appearance**
@@ -194,6 +211,7 @@ Silvan Sons each wear their chapter symbol on their left [pauldron](https://wh40
 Astartes in specialist roles have armour that is mostly in line with the Codex Astartes guidelines, with slight tonal changes made to match elements of the colour scheme of the base marine armour. E.g. While their Chaplains wear the tyical all-black armour, their Techmarine's armour is predominantly orange, their Chaplains choose their brothers' use of silver as their main colour, and their Librarians use a shade of Blue that has noticeable amounts of the rest of the chapter's green tone mixed into it.
 
 <br>
+
 ### **Chapter Symbol**
 
 <img width="179" height="154" alt="SilvanSonsSymbolBordered" src="https://github.com/user-attachments/assets/e21ea8d2-9ab0-4eda-ba7c-87921590faf8" />
@@ -209,6 +227,7 @@ The Silvan Sons wear a triskelion, which obscure records pertaining to Terra's a
 - The 3 callings of the Silvan Sons, when at war: [1.] the fight to protect their home and those that are close to them, primarily against xenos; [2.] the crusade north towards the Siren Storm, to fight back the forces of chaos; and [3.] their campaigns southwards, into the Veiled Region, to purge new worlds of both kinds of enemy.
 
 <br>
+
 ## **NOTED ELEMENTS OF THE SILVAN SONS**
 
 ### **Wargear**
@@ -222,6 +241,7 @@ While the Silvan Sons field [Aggressors](https://wh40k.lexicanum.com/wiki/Aggres
 Larger vehicles are less common than in most chapters, possibly owing to their habits of woodland navigation and mountaineering (nothing much bigger than a man would easily navigate through a forest, nor climb over rocky terrain). For this reason, Silvan Sons prefer airborne transports to the likes of [Land Raiders](https://wh40k.lexicanum.com/wiki/Land_Raider) - [Stormraven Gunships](https://wh40k.lexicanum.com/wiki/Stormraven_Gunship) are particularly favoured, for their ability to carry Dreadnoughts alongside full squads of infantry - and lighter, faster attack vehicles; likely owing largely in part to the influence of the White Scars.
 
 <br>
+
 ### **Relics**
 
 - **Areadbhar:** A relic [Power Spear](https://wh40k.lexicanum.com/wiki/Power_Lance) of renowned striking precision, with a fiery aura, and an as yet unexplained tendency to return to its wielder whenever thrown.
@@ -233,6 +253,7 @@ Larger vehicles are less common than in most chapters, possibly owing to their h
 - **Orna:** Relic power sword, currently wielded by Chapter Master Talorgan, of clan Ywen. This blade was taken from a Fomorian warlord, and re-forged. When first found, due to its design and form, it was thought to have originally been an ancient Virentian blade, from the Dark Age of Technology. Now, it retains some amount of chaotic taint from its time in the hands of the Fomorians, whereby it grants visions of the sword’s past deeds, offering its wilder a small amount of insight and knowledge of those twisted by the warp; both on Virentis and off-world. It takes a truly indomitable will to wield this weapon, successfully using the tactical and strategic advantage it bestows, while steeling oneself against the horrific nightmares and vile temptations that these visions impart.
 
 <br>
+
 ### **Chapter Fleet**
 
 The Silvan Sons possess three ancient [Battle Barges](https://wh40k.lexicanum.com/wiki/Battle_Barge) that they've utilised without loss since the founding of their chapter. Each Battle Barge is entrusted to each member of the Triarchy, to lead their campaigns with the full might of potentially transporting a warband the size of three Clan-companies. They're each named:
@@ -256,6 +277,7 @@ Each of the other Clan-companies' Captains command one of the Silvan Sons' seven
 Whenever the Chapter's command structure alters, and a new Chapter Master or Triarch is chosen, vessel names change accordindly. Because the oath sworn with Knight House Cilix - whereby at least one company of the Silvan Sons or one deployment of Knights will be remain in-system to defend Virentis - it's common to see at least one of the aforementioned Strike Cruisers in orbit, protecting the homeworld.
 
 <br>
+
 ### **Notable Silvan Sons Characters**
 
 **Chapter Master:**
@@ -305,6 +327,7 @@ Whenever the Chapter's command structure alters, and a new Chapter Master or Tri
 - Rhun
 
 <br>
+
 ### **Bonds of Allegiance**
 
 The Silvan Sons maintain the closest connections with their homeworld, the people of Virentis, and Knight house Cilix. Secondary to this, they maintain close allegiances with the Salamanders, White Scars, some of each chapters’ successors (particularly the [Dark Hunters](https://wh40k.lexicanum.com/wiki/Dark_Hunters)), and the Raven Guard in particular; who they regularly reinforce in their local battle against xenos incursions.
@@ -314,6 +337,7 @@ The other factions and forces of the Imperium take only a tertiary position in t
 The Silvan Sons have a relationship with the [Inquisition](https://wh40k.lexicanum.com/wiki/Inquisition) that is of uncertain and inconsistent stability. What little knowledge of the chapter's tendency towards individualism that reaches Terra and the ears of Inquisitors (who might otherwise wish to seek to disband it) is balanced by the Silvan Sons' service record. This is not only one of consistent valor and habit of coming to the rescue of other Imperial forces at times of great need; but also one filled with countless examples of them having fed back intelligence gathered during their excursions into the Veiled Region - knowledge of which is extremely hard come-by. While the Silvan Sons concern themselves, specifically, with prophecies of the peoples inhabiting the region - both in the present and the past, and pertaining to some of the greatest and darkest events to befall the region and the galaxy as a whole - this information is of even greater interest to key personnel in the Inquisition.
 
 <br>
+
 ## REAL-WORLD, MYTHOLOGICAL, AND FICTION-BASED CULTURAL INFLUENCES**
 
 This chapter was inspired by the real-world [Insular Celts](https://en.wikipedia.org/wiki/Insular_Celts) and the [peoples that preceded them](https://en.wikipedia.org/wiki/Neolithic_British_Isles); with elements of [bardic](https://en.wikipedia.org/wiki/Bard) representation in their chaplains, [ovate](https://en.wikipedia.org/wiki/Vates)-like influences filled with [animistic](https://en.wikipedia.org/wiki/Animism), ecologically-minded philosophies and bio-chemical know-how empowering the apothecaries, and a combination of [divination](https://en.wikipedia.org/wiki/Divination) abilities and the pre-iron age peoples' reverence of fire-ritual and [sun-veneration](https://en.wikipedia.org/wiki/Solar_deity#Celtic_mythology) wielded by the librarians similar to ancient [druids](https://en.wikipedia.org/wiki/Druid) - heroic stories to empower them, reminders of their verdant home to revitalise them, and the indomitable power of fire to forge their defences as well as to annihilate their enemies.
