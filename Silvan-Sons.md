@@ -212,66 +212,95 @@ Larger vehicles are less common than in most chapters, possibly owing to their h
 ### **Chapter Fleet**
 
 The Silvan Sons possess three ancient [Battle Barges](https://wh40k.lexicanum.com/wiki/Battle_Barge) that they've utilised without loss since the founding of their chapter. Each Battle Barge is entrusted to each member of the Triarchy, to lead their campaigns with the full might of potentially transporting a warband the size of three Clan-companies. They're each named:
-Shield of Virentis: The Silvan Sons' current flagship, commanded by Chapter Master Talorgan, and utilised primarily by Clan-company Derwen.
-Wildwood's Wrath: Commanded by Captain Taran, and utilised primarily by Clan-company Bedwen.
-Shadow Purge: Commanded by Captain Loarn, and utilised primarily by Clan-company Ywen.
+
+- **Shield of Virentis:** The Silvan Sons' current flagship, commanded by Chapter Master Talorgan, and utilised primarily by Clan-company Derwen.
+- **Wildwood's Wrath:** Commanded by Captain Taran, and utilised primarily by Clan-company Bedwen.
+- **Shadow Purge:** Commanded by Captain Loarn, and utilised primarily by Clan-company Ywen.
+
 Command of the Silvan Sons' flag ship is always entrusted to The Chapter Master, and the other two Battle Barges are commanded by each of the other members of the Triarchy. Owing to the capability of such vessels to house up to three full companies of space marines, and tendency of Silvan Sons deployments to consist of detachments from multiple Clan-companies, it's common for one of these three Battle Barges to be the spear point of a campaign or crusade; fielding both that Clan-company and the other detachments from other Clan-companies who have sworn to aid them in battle.
+
 Each of the other Clan-companies' Captains command one of the Silvan Sons' seven Astartes [Strike Cruisers](https://wh40k.lexicanum.com/wiki/Strike_Cruiser); as well as a number of associated [support vessels (escorts, landers, and the like)](https://wh40k.lexicanum.com/wiki/Space_Marine_Fleet#Escorts). Each is assigned a name relating to the Clan-comany to which it's assigned. I.e. During the current era, in which Chapter Master Talorgan of Clan-company Derwen, and Captains Taran (Clan-company Bedwen) and Loarn (Ywen) command Battle Barges Shield of Virentis, Wildwood's Wrath, and Shadow Purge (respectively), the other vessels are named:
-Strike Cruiser Bedwen
-Strike Cruiser Onnen
-Strike Cruiser Aethnen
-Strike Cruiser Collen
-Strike Cruiser Merywen
-Strike Cruiser Gwernen
-Strike Cruiser Celynnen
+
+- Strike Cruiser Bedwen
+- Strike Cruiser Onnen
+- Strike Cruiser Aethnen
+- Strike Cruiser Collen
+- Strike Cruiser Merywen
+- Strike Cruiser Gwernen
+- Strike Cruiser Celynnen
+
 Whenever the Chapter's command structure alters, and a new Chapter Master or Triarch is chosen, vessel names change accordindly. Because the oath sworn with Knight House Cilix - whereby at least one company of the Silvan Sons or one deployment of Knights will be remain in-system to defend Virentis - it's common to see at least one of the aforementioned Strike Cruisers in orbit, protecting the homeworld.
-Notable Silvan Sons Characters
-Chapter Master:
-Talorgan: of Clan Derwen, Triarch symbolising influence from the Salamanders
-Captains:
-Cador of Clan Aethnen
-Gadeon of Clan Collen
-Galan of Clan Onnen
-Kineth of Clan Gwernen
-Loarn of Clan Ywen, Triarch symbolising influence from the Raven Guard
-Taran of Clan Bedwen, Triarch symbolising influence from the White Scars
-Lieutenants:
-Einion
-Bard-Chaplains:
-Torna
-Druid-Librarians:
-Coel
-Uthyr
-Ovate-Apothecaries:
-Berwyn
-Finn
-Finnian
-Techmarines:
-Rúadán
-Ruarc
-Sergeants:
-Brannoc, Inceptor Sergeant
-Cadafael, Aggressor Sergeant
-Cadwgan, Heavy Intercessor Sergeant
-Cillian, Heavy Intercessor Sergeant
-Maelcun, Outrider Sergeant
-Dreadnoughts:
-Cian
-Veterans:
-Cadoc
-Cynfelyn
-Lúan
-Rhun
-Bonds of Allegiance
+
+### **Notable Silvan Sons Characters**
+
+**Chapter Master:**
+- Talorgan: of Clan Derwen, Triarch symbolising influence from the Salamanders
+
+**Captains:**
+- Cador of Clan Aethnen
+- Gadeon of Clan Collen
+- Galan of Clan Onnen
+- Kineth of Clan Gwernen
+- Loarn of Clan Ywen, Triarch symbolising influence from the Raven Guard
+- Taran of Clan Bedwen, Triarch symbolising influence from the White Scars
+
+**Lieutenants:**
+- Einion
+
+**Bard-Chaplains:**
+- Torna
+
+**Druid-Librarians:**
+- Coel
+- Uthyr
+
+**Ovate-Apothecaries:**
+- Berwyn
+- Finn
+- Finnian
+
+**Techmarines:**
+- Rúadán
+- Ruarc
+
+**Sergeants:**
+- Brannoc, Inceptor Sergeant
+- Cadafael, Aggressor Sergeant
+- Cadwgan, Heavy Intercessor Sergeant
+- Cillian, Heavy Intercessor Sergeant
+- Maelcun, Outrider Sergeant
+
+**Dreadnoughts:**
+- Cian
+
+**Veterans:**
+- Cadoc
+- Cynfelyn
+- Lúan
+- Rhun
+
+### **Bonds of Allegiance**
+
 The Silvan Sons maintain the closest connections with their homeworld, the people of Virentis, and Knight house Cilix. Secondary to this, they maintain close allegiances with the Salamanders, White Scars, some of each chapters’ successors (particularly the [Dark Hunters](https://wh40k.lexicanum.com/wiki/Dark_Hunters)), and the Raven Guard in particular; who they regularly reinforce in their local battle against xenos incursions.
+
 The other factions and forces of the Imperium take only a tertiary position in the loyalties of the Silvan Sons, though the Dark Angels and some closely-bonded other successors of this ancient, first legion have become an occasional and surprising ally, after numerous instances of their having appeared unexpectedly to lend aid in battle against the foes of the Silvan Sons, in dire situations. The Guardians of the Covenant, successors of the Dark Angels, have been the sons of the Lion with whom the Silvan Sons have held closest ties. This is due to the Guardians holding a higher regard for the preservation of mortal life than most of their kin, their prioritisation of a noble goal (the quest for furthering their knowledge and wisdom, by hunting down esoteric arcana and unravelling mysteries), and because of both chapters’ shared history of campaigning in the Veiled Region.
+
 The Silvan Sons have a relationship with the [Inquisition](https://wh40k.lexicanum.com/wiki/Inquisition) that is of uncertain and inconsistent stability. What little knowledge of the chapter's tendency towards individualism that reaches Terra and the ears of Inquisitors (who might otherwise wish to seek to disband it) is balanced by the Silvan Sons' service record. This is not only one of consistent valor and habit of coming to the rescue of other Imperial forces at times of great need; but also one filled with countless examples of them having fed back intelligence gathered during their excursions into the Veiled Region - knowledge of which is extremely hard come-by. While the Silvan Sons concern themselves, specifically, with prophecies of the peoples inhabiting the region - both in the present and the past, and pertaining to some of the greatest and darkest events to befall the region and the galaxy as a whole - this information is of even greater interest to key personnel in the Inquisition.
-Real-world, Mythological, and Fiction-based Cultural Influences
+
+## REAL-WORLD, MYTHOLOGICAL, AND FICTION-BASED CULTURAL INFLUENCES**
+
 This chapter was inspired by the real-world [Insular Celts](https://en.wikipedia.org/wiki/Insular_Celts) and the [peoples that preceded them](https://en.wikipedia.org/wiki/Neolithic_British_Isles); with elements of [bardic](https://en.wikipedia.org/wiki/Bard) representation in their chaplains, [ovate](https://en.wikipedia.org/wiki/Vates)-like influences filled with [animistic](https://en.wikipedia.org/wiki/Animism), ecologically-minded philosophies and bio-chemical know-how empowering the apothecaries, and a combination of [divination](https://en.wikipedia.org/wiki/Divination) abilities and the pre-iron age peoples' reverence of fire-ritual and [sun-veneration](https://en.wikipedia.org/wiki/Solar_deity#Celtic_mythology) wielded by the librarians similar to ancient [druids](https://en.wikipedia.org/wiki/Druid) - heroic stories to empower them, reminders of their verdant home to revitalise them, and the indomitable power of fire to forge their defences as well as to annihilate their enemies.
+
 The [triskelion](https://en.wikipedia.org/wiki/Triskelion) chapter symbol is an iconic and widespread feature of Celtic artwork and [stone-carvings](https://en.wikipedia.org/wiki/Triskelion#Neolithic_to_Iron_Age), from across the numerous Celtic nations and peoples.
+
 The [Fomorians](https://en.wikipedia.org/wiki/Fomorians) are named after an antagonistic race of myriad shapes and characteristics of the same name, found in the ancient Celtic mythology of Ireland and Scotland.
+
 House Cilix’s name was inspired by Greek Mythology: their parent House, [Cadmus](https://en.wikipedia.org/wiki/Cadmus), is named for a king in [Greek mythology](https://en.wikipedia.org/wiki/Greek_mythology), who’s brother was called [Cilix](https://en.wikipedia.org/wiki/Cilix). Cilix was sent to find his captured sister, [Europa](https://en.wikipedia.org/wiki/Europa_(consort_of_Zeus)) (and House Cilix, in this origin story, eventually went and found something that looks like ancient Europe).
+
 Each Clan-company has been given the name of a tree species in the [Welsh language](https://en.wikipedia.org/wiki/Welsh_language); having chosen a range of species that natively inhabit north-western Europe (the vague collection of biomes upon which the planet of Virentis is based), that each have characteristics in various Celtic mythologies that befit the traits of the Silvan Sons.
+
 The languages chosen for naming notable Silvan Sons have come from several different, ancient Celtic peoples: Every character name is either a Brythonic, Cornish, Gaelic, Pictish, or Welsh name - each being either the name of a historic or pseudo-historic person, or a name that has inherent meaning attributed to it that suits the character for whom it was chosen - and the combination of different peoples drawn upon (and the different nuances in spelling and pronunciation styles) is intended to reflect the various different cultures on Virentis from which Silvan Sons aspirants are drawn. For example, Captain Loarn of Clan Derwen is named after the historic [Loarn mac Eirc](https://en.wikipedia.org/wiki/Loarn_mac_Eirc), king of 5th century [Dál Riata](https://en.wikipedia.org/wiki/D%C3%A1l_Riata) (“Loarn” also being derived from the proto-Celtic word for “Fox” - hence his choice as the Triarch representing the characteristics and influences of the Raven Guard) and leads a clan with the Welsh name for the English Oak tree; thought to symbolise endurance in most mythologies, and wide array of other mystical properties across a great many individual ones.
+
 Each relic’s name (and the essence of the storied properties of each) comes from insular Celtic mythology of several different traditions.
+
 As a happy coincidence, the names chosen for the knightly house and the space marine chapter are sci-fi and fantasy references. House Cillix: the ancient race known as the [Killiks](https://starwars.fandom.com/wiki/Killik/Legends), in [Star Wars](https://en.wikipedia.org/wiki/Star_Wars). And Silvan Sons: the [Silvan Elves](https://tolkiengateway.net/wiki/Silvan_elves) of [J.R.R. Tolkien’s](https://en.wikipedia.org/wiki/J._R._R._Tolkien) legendarium, and cognate with the tree-folk [Sylvaneth](https://ageofsigmar.lexicanum.com/wiki/Sylvaneth) in Warhammer Age of Sigmar. It’s another happy coincidence that the Silvan Sons’ knight house connection is related to the planet Raisa, which is a planet in the [Star Trek](https://en.wikipedia.org/wiki/Star_Trek) franchise, though there it’s spelled “[Risa](https://memory-alpha.fandom.com/wiki/Risa)”.
